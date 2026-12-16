@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 The project follows [Semantic Versioning](https://semver.org/).
 
+## 1.0.11 - 2026-12-16
+
+### Fixed
+
+- Add DSH `0.3.0-rc.2` to `engines.dsh` and the host peer dependencies so DSH can activate the plugin.
+
 ## 1.0.10 - 2026-11-26
 
 ### Fixed

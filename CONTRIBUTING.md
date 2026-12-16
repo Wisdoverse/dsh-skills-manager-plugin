@@ -7,9 +7,9 @@ Thanks for helping improve `dsh-skills-manager`.
 - Node.js `^22.19.0 || >=24.0.0`;
 - pnpm 11;
 - Git;
-- DeepSeek Harness `0.2.2-rc.5` and `0.2.3-alpha.2` for current integration smoke tests.
+- DeepSeek Harness `0.2.2-rc.5`, `0.2.3-alpha.2`, and `0.3.0-rc.2` for current integration smoke tests.
 - Node.js `>=24.9.0` for DSH `0.2.2-rc.5`.
-- Node.js `^24.22.3 || >=26.13.1` for DSH `0.2.3-alpha.2`.
+- Node.js `^24.22.3 || >=26.13.1` for DSH `0.2.3-alpha.2` and `0.3.0-rc.2`.
 
 ## Setup
 
@@ -31,7 +31,7 @@ pnpm pack --dry-run
 
 The test suite includes a package-contract check for `dsh.bundle`, `cordis.patch.yml`, exports, and packaged files. CI runs the same gates on Ubuntu and Windows with the supported Node.js versions.
 
-The lockfile retains DSH `0.1.1-rc.2` for legacy API regression tests. Run host smoke tests on both listed versions.
+The lockfile retains DSH `0.1.1-rc.2` for legacy API regression tests. Run host smoke tests on the listed versions.
 
 For changes to the bundle or host wiring, also install the checkout into a disposable DSH Home and verify the composed configuration contains the plugin layer:
 
