@@ -7,9 +7,9 @@ Thanks for helping improve `dsh-skills-manager`.
 - Node.js `^22.19.0 || >=24.0.0`;
 - pnpm 11;
 - Git;
-- DeepSeek Harness `0.2.2-rc.5`, `0.2.3-alpha.2`, and `0.3.0-rc.2` for current integration smoke tests.
+- DeepSeek Harness `0.2.2-rc.5`, `0.2.3-alpha.2`, `0.3.0-rc.2`, and `0.4.0-rc.1` for current integration smoke tests.
 - Node.js `>=24.9.0` for DSH `0.2.2-rc.5`.
-- Node.js `^24.22.3 || >=26.13.1` for DSH `0.2.3-alpha.2` and `0.3.0-rc.2`.
+- Node.js `^24.22.3 || >=26.13.1` for DSH `0.2.3-alpha.2`, `0.3.0-rc.2`, and `0.4.0-rc.1`.
 
 ## Setup
 
