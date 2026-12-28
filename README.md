@@ -93,7 +93,7 @@ By default, a turn can auto-load up to two skills and suggest up to three. Activ
 
 ### Requirements
 
-- DeepSeek Harness `0.1.1-rc.2`, `0.1.2-alpha.3`, `0.1.3-alpha.1`, `0.2.0-rc.2`, `0.2.1-rc.2`, `0.2.1-rc.3`, `0.2.1-rc.5`, `0.2.2-rc.1`, `0.2.2-rc.3`, `0.2.2-rc.5`, `0.2.3-alpha.2`, or `0.3.0-rc.2`.
+- DeepSeek Harness `0.1.1-rc.2`, `0.1.2-alpha.3`, `0.1.3-alpha.1`, `0.2.0-rc.2`, `0.2.1-rc.2`, `0.2.1-rc.3`, `0.2.1-rc.5`, `0.2.2-rc.1`, `0.2.2-rc.3`, `0.2.2-rc.5`, `0.2.3-alpha.2`, `0.3.0-rc.2`, or `0.4.0-rc.1`.
 - Node.js `^22.19.0 || >=24.0.0`;
 - pnpm available on `PATH` for `dsh plugin`.
 
@@ -162,6 +162,8 @@ For DSH `0.2.2-rc.5` or `0.2.3-alpha.2`, install plugin `1.0.10` or later.
 DSH `0.2.2-rc.5` requires Node.js `>=24.9.0`. DSH `0.2.3-alpha.2` requires Node.js `^24.22.3 || >=26.13.1`.
 
 For DSH `0.3.0-rc.2`, install plugin `1.0.11` or later. This host requires Node.js `^24.22.3 || >=26.13.1`.
+
+For DSH `0.4.0-rc.1`, install plugin `1.0.12` or later. This host requires Node.js `^24.22.3 || >=26.13.1`.
 
 The `engines.dsh` declaration and host peer dependencies specify the same supported versions. Other `0.2.x` versions remain outside that range.
 
