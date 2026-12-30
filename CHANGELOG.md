@@ -4,6 +4,23 @@ All notable changes to this project are documented in this file.
 
 The project follows [Semantic Versioning](https://semver.org/).
 
+## 1.1.0 - 2026-12-30
+
+### Added
+
+- Search skills by name or description in Settings.
+- Switch between all skills, Git sources, and recent activity.
+
+### Changed
+
+- Group the activation switch, automatic loading limit, and project workspace at the top of Settings.
+- Show user and project skills before bundled skills. Expand a skill to view details and edit custom triggers.
+- Keep keyboard focus during saves and retain the repository and ref after a failed installation.
+
+### Fixed
+
+- Keep triggers from `SKILL.md` separate from custom triggers. Leaving an unchanged field no longer saves an override.
+
 ## 1.0.12 - 2026-12-28
 
 ### Fixed

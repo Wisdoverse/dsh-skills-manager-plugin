@@ -293,19 +293,19 @@ Filesystem Provider 按以下优先级解析 Skill 根目录：
 
 ### Settings 界面
 
-![DSH Web Profile 中的 Skill Management 设置界面](https://raw.githubusercontent.com/Wisdoverse/dsh-skills-manager-plugin/main/assets/skill-manager-settings.jpg)
+![DSH Web 中的主动加载设置和可搜索的 Skill 列表](https://raw.githubusercontent.com/Wisdoverse/dsh-skills-manager-plugin/main/assets/skill-manager-settings.jpg)
 
-*页面展示激活控制、来源信息和 Skill 管理操作。*
+在 **设置** 中选择 **Skill 管理**。页面跟随 DSH 的显示语言，支持简体中文和英文。
 
-Settings → **Skill 管理** 提供：
+页面顶部提供主动加载开关和每轮自动加载的数量上限。
+要查看项目 Skill，请展开 **项目工作区** 并输入项目路径。
+要添加仓库，请选择 **从 Git 安装**。
 
-- 跟随 DSH 当前显示语言切换的英文与简体中文界面；
-- 主动激活总开关；
-- 每轮自动加载数量限制；
-- GitHub 安装与更新操作；
-- 每个 Skill 的模式、触发词、Hook、来源与 commit 信息；
-- 项目 workspace 选择；
-- 卸载操作与最近历史。
+| 视图 | 可用操作 |
+| --- | --- |
+| **全部 Skill** | 按名称或描述搜索。选择加载模式。展开 Skill 可以编辑自定义触发词、查看 Hook 数量或移除由 Git 管理的 Skill。 |
+| **Git 来源** | 查看版本、提交、Hook 数量和已安装的 Skill。更新来源。 |
+| **最近记录** | 查看操作记录和更新错误。 |
 
 ### 模型工具
 
