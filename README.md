@@ -293,19 +293,19 @@ Project-local skills remain owned by the project's Git repository. The manager's
 
 ### Settings UI
 
-![Skill Management settings in the DSH Web profile](https://raw.githubusercontent.com/Wisdoverse/dsh-skills-manager-plugin/main/assets/skill-manager-settings.jpg)
+![Activation controls and searchable skill list in DSH Web](https://raw.githubusercontent.com/Wisdoverse/dsh-skills-manager-plugin/main/assets/skill-manager-settings.jpg)
 
-*The settings page shows activation controls, source details, and skill management actions.*
+In **Settings**, select **Skill manager**. The page follows the DSH display language and supports English and Simplified Chinese.
 
-Settings → **Skill Management** provides:
+The top section controls proactive loading and the maximum number of skills that DSH loads per turn.
+Expand **Project workspace** to include skills from a project.
+Select **Install from Git** to add a repository.
 
-- English and Simplified Chinese copy that follows the active DSH display language;
-- a master switch for proactive activation;
-- per-turn auto-load limits;
-- GitHub install and update controls;
-- per-skill mode, trigger, hook, source, and commit details;
-- project workspace selection;
-- uninstall actions and recent operation history.
+| View | Available actions |
+| --- | --- |
+| **All skills** | Search by name or description. Select a loading mode. Expand a skill to edit custom triggers, check the hook count, or remove a Git-managed skill. |
+| **Git sources** | Check versions, commits, hook counts, and installed skills. Update the sources. |
+| **Recent activity** | Review changes and update errors. |
 
 ### Model tool
 
